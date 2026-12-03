@@ -11,11 +11,11 @@ Run Dex on a Linux server you control, then use it from your Mac, phone, or brow
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dex-native-dark.jpg">
-  <img src="assets/dex-native-light.jpg" alt="Dex for Mac in Demo Mode, showing a still lineup of Plush, Matte, and Classic bots and DexBot’s progress in the chat.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dex-glass-dark.jpg">
+  <img src="assets/dex-glass-light.jpg" alt="Dex for Mac in Demo Mode, showing a still lineup of Plush, Matte, and Classic bots and DexBot’s progress in the chat.">
 </picture>
 
-Captured in the native Dex Mac app, in Demo Mode. [Light](assets/dex-native-light.jpg) · [Dark](assets/dex-native-dark.jpg)
+Captured in the native Dex Mac app, in Demo Mode, with a dune backdrop behind the glass. [Light](assets/dex-glass-light.jpg) · [Dark](assets/dex-glass-dark.jpg)
 
 Dex lets you keep different jobs in separate bots. A bot can use a Linux desktop on your server while you follow its progress and take control when needed. The Mac app, phone apps, and web client are ways to reach the same linked server.
 
