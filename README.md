@@ -11,8 +11,8 @@ Run Dex on a Linux server you control, then use it from your Mac, phone, or brow
 </p>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dex-sand-lineup.jpg">
-  <img src="assets/dex-sand-lineup.webp" alt="The Dex app in Sand theme with a glass-style window and a still sidebar showcasing Plush, Matte, and Classic bot looks while DexBot compares prices in the chat.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dex-sand-chat.jpg">
+  <img src="assets/dex-sand-chat.webp" alt="The Dex app in Sand theme with a glass-style window and a still sidebar showcasing Plush, Matte, and Classic bot looks. DexBot’s activity appears only in the chat.">
 </picture>
 
 [Watch the preview with playback controls](https://developingadventures.com/dex).
