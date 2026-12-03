@@ -10,7 +10,12 @@ Run Dex on a Linux server you control, then use it from your Mac, phone, or brow
   <a href="docs/self-hosting.md">Self-hosting guide</a>
 </p>
 
-![The redesigned Dex app in Demo Mode showing the new plush bot avatars, Penny’s sample conversation, and the agent activity and computer panel](assets/dex-app-window.jpg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dex-sand-app-poster.jpg">
+  <img src="assets/dex-sand-app-work.webp" alt="The Dex app in Sand theme with a glass-style window and a pinned DexBot animating while working on a sample chat.">
+</picture>
+
+[Watch the preview with playback controls](https://developingadventures.com/dex).
 
 Dex lets you keep different jobs in separate bots. A bot can use a Linux desktop on your server while you follow its progress and take control when needed. The Mac app, phone apps, and web client are ways to reach the same linked server.
 
